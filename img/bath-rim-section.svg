@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <title>Примыкание ванны к стене в разрезе</title>
+  <desc>Плитка и клей поверх гидроизоляции стены. Лента под облицовкой соединяет гидроизоляцию с бортом ванны. Между плиткой и бортом оставлен зазор с эластичным швом.</desc>
+  <defs>
+    <pattern id="wall" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0v12" stroke="#adaea4" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#faf9f5"/>
+  <g font-family="system-ui, sans-serif" fill="#292e27">
+    <text x="44" y="58" font-size="30" font-weight="700">Примыкание ванны к стене</text>
+    <text x="44" y="88" font-size="17" fill="#52594f">Разрез узла · без масштаба</text>
+
+    <path d="M72 117h139v323H72z" fill="#e1e1d9" stroke="#74796f" stroke-width="2"/>
+    <path d="M72 117h139v323H72z" fill="url(#wall)"/>
+    <path d="M211 117h11v217h-11z" fill="#4a7861"/>
+    <path d="M222 117h31v202h-31z" fill="#cdc9bc" stroke="#898476" stroke-width="2"/>
+    <path d="M253 117h46v202h-46z" fill="#eee5d6" stroke="#8f8577" stroke-width="2"/>
+    <path d="M253 215h46" stroke="#8f8577" stroke-width="2"/>
+    <path d="M222 242v77q0 17 20 17v38" fill="none" stroke="#b65c24" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M247 341h116q35 0 54 34l29 65h-15l-29-58q-14-26-41-26H247z" fill="#fff" stroke="#657269" stroke-width="2.5"/>
+    <path d="M260 319h38q1 14 14 22h-52z" fill="#527e9b"/>
+
+    <g fill="none" stroke="#626b60" stroke-width="1.8">
+      <path d="M153 153h254l28-28h29"/>
+      <path d="M216 181h207l19-16h22"/>
+      <path d="M277 219h187"/>
+      <path d="M225 278h239"/>
+      <path d="M283 330h181"/>
+      <path d="M357 351h84l23 32"/>
+    </g>
+    <g fill="#475246">
+      <circle cx="153" cy="153" r="3"/><circle cx="216" cy="181" r="3"/><circle cx="277" cy="219" r="3"/>
+      <circle cx="225" cy="278" r="3"/><circle cx="283" cy="330" r="3"/><circle cx="357" cy="351" r="3"/>
+    </g>
+    <g font-size="23">
+      <text x="476" y="132">Стена</text>
+      <text x="476" y="172">Гидроизоляция стены</text>
+      <text x="476" y="227">Плитка на клею</text>
+      <text x="476" y="286" fill="#984817">Лента под плиткой</text>
+      <text x="476" y="338" fill="#365f7b">Эластичный шов</text>
+      <text x="476" y="391">Борт ванны</text>
+    </g>
+    <text x="44" y="476" font-size="19" font-weight="600">Плитка нависает над бортом с зазором</text>
+  </g>
+</svg>

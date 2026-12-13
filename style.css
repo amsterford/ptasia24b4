@@ -44,6 +44,9 @@ h3{font-size:16px;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
 .dimension{font-size:15px;font-weight:600;color:var(--accent)}
 .tile-info p:last-child,.note p{font-size:14px;color:var(--muted);margin-top:7px}
 .note{border:1px dashed var(--line);padding:15px 16px;border-radius:10px;margin-top:14px}
+#bath-installation ol{margin:10px 0 16px;padding-inline-start:22px}
+#bath-installation li + li{margin-top:7px}
+.bath-diagrams .image-action{top:8px;bottom:auto}
 .note + .gallery{margin-top:16px}
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .figure{margin:0;background:var(--paper);overflow:hidden;border:1px solid var(--line);border-radius:var(--radius)}
