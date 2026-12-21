@@ -55,6 +55,8 @@ h3{font-size:16px;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
 .image-link{display:block;position:relative;background:#eeece6;aspect-ratio: 16/10;overflow:hidden}
 .image-link img{display:block;width:100%;height:100%;object-fit:contain}
 .image-link.portrait{aspect-ratio: 5/4}
+#corridor-tiles .image-link{width:100%;max-height:none;aspect-ratio:auto}
+#corridor-tiles .image-link img{height:auto}
 .image-action{position:absolute;right:8px;bottom:8px;background:#fff;color:var(--ink);font-size:12px;font-weight:600;padding:5px 9px;border-radius:7px;box-shadow:0 2px 8px #0002}
 figcaption{display:flex;align-items:flex-start;gap:12px;padding:15px}
 .figure-no{font-size:12px;line-height:1.8;color:var(--muted);font-variant-numeric:tabular-nums}
