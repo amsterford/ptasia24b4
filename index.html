@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f7f7f4">
   <title>Ptasia — материалы для ремонта</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=2" defer></script>
 </head>
 <body>
   <header class="header">
@@ -51,7 +51,15 @@
       </div>
       <div class="tile-layouts" id="bathroom-tiles">
         <h3 class="layout-heading">Санузел — раскладка стен</h3>
-        <div class="gallery wall-layouts">
+        <div class="carousel-navigation" hidden>
+          <div class="carousel-controls" role="group" aria-label="Листание схем">
+            <button type="button" class="carousel-prev" aria-label="Предыдущая схема" aria-controls="bathroom-wall-slides" aria-disabled="true">← Назад</button>
+            <span class="carousel-counter" aria-live="polite" aria-atomic="true">1 из 4</span>
+            <button type="button" class="carousel-next" aria-label="Следующая схема" aria-controls="bathroom-wall-slides" aria-disabled="false">Далее →</button>
+          </div>
+          <p class="carousel-tip">Листайте кнопками или проводите пальцем по схеме влево и вправо.</p>
+        </div>
+        <div class="gallery wall-layouts" id="bathroom-wall-slides">
           <figure class="figure">
             <a class="image-link" href="img/image_2026-12-22_17-17-12.png" data-lightbox data-caption="Стена с умывальником и душем" aria-label="Увеличить схему: Стена с умывальником и душем">
               <img src="img/image_2026-12-22_17-17-12.png" width="1083" height="1149" alt="Стена с умывальником и душем — раскладка плитки с размерами и швами." loading="lazy">

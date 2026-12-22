@@ -62,6 +62,14 @@ h3{font-size:16px;font-weight:650;line-height:1.35;overflow-wrap:anywhere}
 .wall-layouts{align-items:start}
 .wall-layouts .image-link{width:100%;aspect-ratio:auto}
 .wall-layouts .image-link img{height:auto}
+.tile-layouts.carousel-ready{max-width:640px;margin-inline:auto}
+.carousel-ready .wall-layouts{display:block;touch-action:pan-y pinch-zoom}
+.carousel-navigation{margin-bottom:12px}
+.carousel-controls{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.carousel-controls button{min-height:44px;padding:8px 10px;border:1px solid var(--accent);border-radius:10px;background:var(--accent);color:#fff;font-size:15px;font-weight:650;cursor:pointer;white-space:nowrap}
+.carousel-controls button[aria-disabled="true"]{border-color:var(--line);background:var(--paper);color:var(--muted);cursor:default}
+.carousel-counter{font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}
+.carousel-tip{margin-top:7px;text-align:center;color:var(--muted);font-size:13px}
 .tile-layouts + .gallery{margin-top:22px}
 .image-action{position:absolute;right:8px;bottom:8px;background:#fff;color:var(--ink);font-size:12px;font-weight:600;padding:5px 9px;border-radius:7px;box-shadow:0 2px 8px #0002}
 figcaption{display:flex;align-items:flex-start;gap:12px;padding:15px}
@@ -82,3 +90,10 @@ dialog::backdrop{background:#171b17bd}
 @media(max-width:680px){.shell{padding-inline:16px}.header-inner{min-height:60px}.brand-sub{display:none}.intro{padding:34px 0 24px}.intro>p{font-size:16px}.section-nav,.tile-grid,.gallery{grid-template-columns:1fr}.section{margin-top:28px;padding-bottom:28px}.tile-card{grid-template-columns:96px 1fr}.tile-info{padding:12px}.image-link.portrait{aspect-ratio:auto}.image-link.portrait img{height:auto}.lightbox-actions{gap:7px}.lightbox-bar p{font-size:12px}.lightbox-actions a{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body{background:white}.shell{max-width:none;padding:0}.header,.section-nav,.footer,.image-action,dialog{display:none!important}.intro{padding:0 0 15px}.section{padding-bottom:20px;margin-top:20px}.gallery,.tile-grid{grid-template-columns:1fr 1fr}.figure,.tile-card,.note{break-inside:avoid}.image-link{height:auto;aspect-ratio:auto}.image-link img{height:auto}.status{border:1px solid #ccc}.notice{border:1px solid #ccc}}
+
+@media print{
+  .tile-layouts.carousel-ready{max-width:none}
+  .carousel-navigation{display:none!important}
+  .carousel-ready .wall-layouts{display:grid}
+  .carousel-ready .wall-layouts .figure[hidden]{display:block!important}
+}
